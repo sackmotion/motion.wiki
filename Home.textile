@@ -1,7 +1,7 @@
 Welcome to the motion wiki!
 This repository now it's out of date !
 
-Current development it's in https://github.com/Motion-Project/motion
+Current development it's in Mr-Dave:https://github.com/Motion-Project/motion
 
 
 --- Out of date repository ---
