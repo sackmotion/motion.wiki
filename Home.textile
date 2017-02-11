@@ -1,4 +1,10 @@
 Welcome to the motion wiki!
+This repository now it's out of date !
+
+Current development it's in https://github.com/Motion-Project/motion
+
+
+--- Out of date repository ---
 
 Just created a GIT repository from motion svn , get it using GIT :
 
